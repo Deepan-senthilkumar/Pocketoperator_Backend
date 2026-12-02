@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# Environment files & secrets
+.env
+.env.*
+!.env.example
+
+# Logs and local artifacts
+logs/
+*.log
+tmp/
+.mongo-rs/
+exports/
+coverage/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
